@@ -1,0 +1,474 @@
+/* Todo List CSS Styles - Dark Theme */
+
+/* Container and Layout */
+.todo-container {
+  max-width: 800px;
+  margin: 0 auto;
+  padding: 24px;
+  font-family: 'Arial', sans-serif;
+  background-color: #0f1419;
+  min-height: 100vh;
+  color: #e2e8f0;
+}
+
+/* Header Styles */
+.todo-header {
+  font-size: 28px;
+  font-weight: bold;
+  color: #f1f5f9;
+  margin-bottom: 32px;
+  text-align: center;
+  text-shadow: 0 2px 4px rgba(0, 0, 0, 0.3);
+}
+
+/* Form Section Styles */
+.form-section {
+  background-color: #1e293b;
+  padding: 24px;
+  border-radius: 12px;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.3), 0 1px 3px rgba(0, 0, 0, 0.5);
+  margin-bottom: 32px;
+  border: 1px solid #334155;
+}
+
+.form-title {
+  font-size: 20px;
+  font-weight: 600;
+  color: #f8fafc;
+  margin-bottom: 16px;
+}
+
+/* Input Styles */
+.input-group {
+  margin-bottom: 16px;
+}
+
+.input-label {
+  display: block;
+  font-size: 14px;
+  font-weight: 500;
+  color: #cbd5e1;
+  margin-bottom: 8px;
+}
+
+.input-field {
+  width: 100%;
+  padding: 10px 14px;
+  border: 1px solid #475569;
+  border-radius: 8px;
+  font-size: 14px;
+  outline: none;
+  transition: all 0.3s ease;
+  box-sizing: border-box;
+  background-color: #334155;
+  color: #f1f5f9;
+}
+
+.input-field::placeholder {
+  color: #94a3b8;
+}
+
+.input-field:focus {
+  border-color: #3b82f6;
+  box-shadow: 0 0 0 3px rgba(59, 130, 246, 0.2);
+  background-color: #1e293b;
+}
+
+.textarea-field {
+  width: 100%;
+  padding: 10px 14px;
+  border: 1px solid #475569;
+  border-radius: 8px;
+  font-size: 14px;
+  outline: none;
+  resize: vertical;
+  min-height: 80px;
+  font-family: 'Arial', sans-serif;
+  transition: all 0.3s ease;
+  box-sizing: border-box;
+  background-color: #334155;
+  color: #f1f5f9;
+}
+
+.textarea-field::placeholder {
+  color: #94a3b8;
+}
+
+.textarea-field:focus {
+  border-color: #3b82f6;
+  box-shadow: 0 0 0 3px rgba(59, 130, 246, 0.2);
+  background-color: #1e293b;
+}
+
+.input-error {
+  border-color: #ef4444 !important;
+  box-shadow: 0 0 0 3px rgba(239, 68, 68, 0.2) !important;
+}
+
+.error-text {
+  color: #fca5a5;
+  font-size: 12px;
+  margin-top: 4px;
+}
+
+/* Button Styles */
+.button-container {
+  display: flex;
+  gap: 12px;
+}
+
+.btn {
+  padding: 10px 18px;
+  border-radius: 8px;
+  font-size: 14px;
+  font-weight: 600;
+  border: none;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.3);
+}
+
+.btn-add {
+  background: linear-gradient(135deg, #3b82f6, #1d4ed8);
+  color: white;
+}
+
+.btn-add:hover {
+  background: linear-gradient(135deg, #1d4ed8, #1e40af);
+  transform: translateY(-2px);
+  box-shadow: 0 4px 8px rgba(59, 130, 246, 0.4);
+}
+
+.btn-update {
+  background: linear-gradient(135deg, #10b981, #047857);
+  color: white;
+}
+
+.btn-update:hover {
+  background: linear-gradient(135deg, #047857, #065f46);
+  transform: translateY(-2px);
+  box-shadow: 0 4px 8px rgba(16, 185, 129, 0.4);
+}
+
+.btn-cancel {
+  background: linear-gradient(135deg, #6b7280, #4b5563);
+  color: white;
+}
+
+.btn-cancel:hover {
+  background: linear-gradient(135deg, #4b5563, #374151);
+  transform: translateY(-2px);
+  box-shadow: 0 4px 8px rgba(107, 114, 128, 0.4);
+}
+
+.btn-edit {
+  background: linear-gradient(135deg, #f59e0b, #d97706);
+  color: white;
+  padding: 8px 14px;
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.btn-edit:hover:not(.btn-disabled) {
+  background: linear-gradient(135deg, #d97706, #b45309);
+  transform: translateY(-1px);
+  box-shadow: 0 3px 6px rgba(245, 158, 11, 0.4);
+}
+
+.btn-disabled {
+  background: #374151 !important;
+  color: #6b7280 !important;
+  cursor: not-allowed !important;
+  box-shadow: none !important;
+  transform: none !important;
+}
+
+.btn-delete {
+  background: linear-gradient(135deg, #ef4444, #dc2626);
+  color: white;
+  padding: 8px 14px;
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.btn-delete:hover {
+  background: linear-gradient(135deg, #dc2626, #b91c1c);
+  transform: translateY(-1px);
+  box-shadow: 0 3px 6px rgba(239, 68, 68, 0.4);
+}
+
+/* List Section Styles */
+.list-section {
+  margin-top: 32px;
+}
+
+.list-title {
+  font-size: 20px;
+  font-weight: 600;
+  color: #f8fafc;
+  margin-bottom: 16px;
+}
+
+/* Empty State */
+.empty-state {
+  text-align: center;
+  padding: 48px 32px;
+  background-color: #1e293b;
+  border-radius: 12px;
+  border: 1px solid #334155;
+}
+
+.empty-text {
+  color: #94a3b8;
+  font-size: 18px;
+  margin-bottom: 8px;
+  font-weight: 500;
+}
+
+.empty-subtext {
+  color: #64748b;
+  font-size: 14px;
+}
+
+/* Task List Styles */
+.task-list {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.task-card {
+  background: linear-gradient(145deg, #1e293b, #334155);
+  border: 1px solid #475569;
+  border-radius: 12px;
+  padding: 20px;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.3), 0 2px 4px rgba(0, 0, 0, 0.2);
+  transition: all 0.3s ease;
+  cursor: grab;
+  user-select: none;
+  position: relative;
+  overflow: hidden;
+}
+
+.task-card::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 3px;
+  background: linear-gradient(90deg, #3b82f6, #8b5cf6, #06b6d4);
+  opacity: 0;
+  transition: opacity 0.3s ease;
+}
+
+.task-card:hover {
+  box-shadow: 0 8px 15px rgba(0, 0, 0, 0.4), 0 4px 6px rgba(0, 0, 0, 0.3);
+  transform: translateY(-4px);
+  border-color: #64748b;
+}
+
+.task-card:hover::before {
+  opacity: 1;
+}
+
+.task-card:active {
+  cursor: grabbing;
+}
+
+.task-card-editing {
+  border-color: #3b82f6 !important;
+  box-shadow: 0 0 0 3px rgba(59, 130, 246, 0.3), 0 8px 15px rgba(0, 0, 0, 0.4) !important;
+  cursor: default !important;
+  background: linear-gradient(145deg, #1e293b, #3b82f6);
+}
+
+.task-card-editing::before {
+  opacity: 1;
+  background: linear-gradient(90deg, #60a5fa, #a78bfa, #22d3ee);
+}
+
+.task-card-dragging {
+  opacity: 0.7;
+  transform: rotate(3deg) scale(1.05) translateY(-8px);
+  box-shadow: 0 15px 30px rgba(0, 0, 0, 0.5), 0 5px 15px rgba(0, 0, 0, 0.3);
+  z-index: 1000;
+  cursor: grabbing;
+  background: linear-gradient(145deg, #334155, #475569);
+}
+
+.task-card-drag-over {
+  border-color: #10b981 !important;
+  border-width: 2px !important;
+  box-shadow: 0 0 0 3px rgba(16, 185, 129, 0.3), 0 12px 25px rgba(0, 0, 0, 0.4) !important;
+  background: linear-gradient(145deg, #1e293b, #10b981) !important;
+  transform: translateY(-6px) scale(1.02);
+}
+
+.task-card-drag-over::before {
+  opacity: 1;
+  background: linear-gradient(90deg, #34d399, #10b981, #059669);
+}
+
+.task-content {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+}
+
+.task-info {
+  flex: 1;
+  margin-right: 16px;
+}
+
+.task-title {
+  font-size: 18px;
+  font-weight: 600;
+  color: #f1f5f9;
+  margin-bottom: 8px;
+  line-height: 1.4;
+}
+
+.task-description {
+  color: #cbd5e1;
+  margin-bottom: 12px;
+  line-height: 1.6;
+  font-size: 14px;
+}
+
+.task-date {
+  font-size: 12px;
+  color: #94a3b8;
+  font-weight: 500;
+}
+
+.task-actions {
+  display: flex;
+  gap: 8px;
+  flex-shrink: 0;
+}
+
+/* Scrollbar Styling */
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #1e293b;
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #475569;
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #64748b;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  .todo-container {
+    padding: 16px;
+  }
+
+  .todo-header {
+    font-size: 24px;
+    margin-bottom: 24px;
+  }
+
+  .form-section {
+    padding: 20px;
+    margin-bottom: 24px;
+  }
+
+  .task-content {
+    flex-direction: column;
+    gap: 16px;
+  }
+
+  .task-info {
+    margin-right: 0;
+    margin-bottom: 16px;
+  }
+
+  .task-actions {
+    align-self: flex-start;
+  }
+
+  .button-container {
+    flex-direction: column;
+  }
+
+  .btn {
+    width: 100%;
+  }
+
+  /* Mobile drag and drop adjustments */
+  .task-card {
+    cursor: default;
+  }
+
+  .task-card:hover {
+    transform: translateY(-2px);
+  }
+
+  .task-card-drag-over {
+    transform: translateY(-2px) scale(1.01) !important;
+  }
+}
+
+/* Drag and drop animations */
+@keyframes dragEnter {
+  0% {
+    transform: scale(1);
+  }
+  50% {
+    transform: scale(1.02);
+  }
+  100% {
+    transform: scale(1.02) translateY(-6px);
+  }
+}
+
+@keyframes dragLeave {
+  0% {
+    transform: scale(1.02) translateY(-6px);
+  }
+  100% {
+    transform: scale(1);
+  }
+}
+
+.task-card-drag-over {
+  animation: dragEnter 0.2s ease-out forwards;
+}
+
+/* Smooth reordering animation */
+.task-list {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.task-list > * {
+  transition: transform 0.3s ease, opacity 0.3s ease;
+}
+
+/* Add some glow effects for interactive elements */
+.btn:focus {
+  outline: none;
+  box-shadow: 0 0 0 3px rgba(59, 130, 246, 0.3);
+}
+
+.task-card:focus-within {
+  border-color: #3b82f6;
+  box-shadow: 0 0 0 2px rgba(59, 130, 246, 0.2), 0 8px 15px rgba(0, 0, 0, 0.4);
+}
+
+/* Loading/transition effects */
+* {
+  transition: background-color 0.3s ease, border-color 0.3s ease,
+    color 0.3s ease;
+}
